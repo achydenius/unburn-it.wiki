@@ -14,3 +14,4 @@
 - [ ] add small amount of shading to the scene (?)
 - [ ] custom loader instead of Babylon.js default
 - [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
+- [ ] WebM instead of mp3 (?)
