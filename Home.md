@@ -5,6 +5,8 @@
 - [ ] redirect www.unburn.it to unburn.it (?)
 - [x] separate dev & prod deployments (dev.unburn.it & unburn.it)
 - [ ] remove wiping S3 production at some point (?)
+- [ ] favicon
+- [ ] sharing metadata etc.
 
 # TODO:
 - [ ] add initial audio loops & cross fading
