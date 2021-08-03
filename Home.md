@@ -9,7 +9,7 @@
 - [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
 - [ ] WebM instead of mp3 (?)
 
-# Infrastructure TODO:
+# Infrastructure/technical TODO:
 - [x] TypeScript
 - [x] CDK for setting up infrastructure
 - [x] deployment pipeline (CDK)
@@ -19,3 +19,4 @@
 - [ ] favicon
 - [ ] social sharing metadata etc.
 - [ ] simple analytics (or is AWS enough?)
+- [ ] split JS code at least into loader (small) and main (the large one) bundles
