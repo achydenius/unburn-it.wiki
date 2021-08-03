@@ -13,10 +13,11 @@
 - [x] TypeScript
 - [x] CDK for setting up infrastructure
 - [x] deployment pipeline (CDK)
-- [ ] redirect www.unburn.it to unburn.it (?)
 - [x] separate dev & prod deployments (dev.unburn.it & unburn.it)
-- [ ] remove wiping S3 production at some point (?)
 - [ ] favicon
-- [ ] social sharing metadata etc.
-- [ ] simple analytics (or is AWS enough?)
 - [ ] split JS code at least into loader (small) and main (the large one) bundles
+- [ ] optimize .glb size (most likely textures)
+- [ ] social sharing metadata etc. (also for placeholder page)
+- [ ] simple analytics (or is AWS enough?)
+- [ ] redirect www.unburn.it to unburn.it (?)
+- [ ] remove wiping S3 production at some point (?)
