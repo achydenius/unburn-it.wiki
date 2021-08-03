@@ -1,7 +1,8 @@
 # TODO:
 - [x] add initial audio loops & cross fading
 - [x] initial movement: rotate horizontally by dragging mouse
-- [ ] "play" click interaction
+- [ ] play button interaction: hover and click (add sound for the latter?)
+- [ ] transition from intro to main scene
 - [ ] verify that interaction works with mobile (esp. pinch, etc.)
 - [ ] move some of the objects up and down with water (?)
 - [ ] add small amount of shading to the scene (?)
@@ -15,9 +16,9 @@
 - [x] deployment pipeline (CDK)
 - [x] separate dev & prod deployments (dev.unburn.it & unburn.it)
 - [ ] favicon
+- [ ] social sharing metadata etc. (also for placeholder page)
 - [ ] split JS code at least into loader (small) and main (the large one) bundles
 - [ ] optimize .glb size (most likely textures)
-- [ ] social sharing metadata etc. (also for placeholder page)
 - [ ] simple analytics (or is AWS enough?)
 - [ ] redirect www.unburn.it to unburn.it (?)
 - [ ] remove wiping S3 production at some point (?)
