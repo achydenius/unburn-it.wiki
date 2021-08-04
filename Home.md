@@ -1,7 +1,8 @@
 # TODO:
 - [x] add initial audio loops & cross fading
 - [x] initial movement: rotate horizontally by dragging mouse
-- [ ] play button interaction: hover and click (add sound for the latter?)
+- [ ] play button interaction: hover and click with sound
+- [ ] move the fish around
 - [ ] transition from intro to main scene
 - [ ] verify that interaction works with mobile (esp. pinch, etc.)
 - [ ] move some of the objects up and down with water (?)
