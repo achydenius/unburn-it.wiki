@@ -20,5 +20,6 @@
 - [ ] split JS code at least into loader (small) and main (the large one) bundles
 - [ ] optimize .glb size (most likely textures)
 - [ ] simple analytics (or is AWS enough?)
+- [ ] support older browsers via Babel (especially Promises/async/await)
 - [ ] redirect www.unburn.it to unburn.it (?)
 - [ ] remove wiping S3 production at some point (?)
