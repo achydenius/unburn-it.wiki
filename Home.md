@@ -18,6 +18,7 @@
 - [x] separate dev & prod deployments (dev.unburn.it & unburn.it)
 - [ ] favicon
 - [ ] social sharing metadata etc. (also for placeholder page)
+- [ ] replace Howler with Babylon.js audio
 - [ ] split JS code at least into loader (small) and main (the large one) bundles
 - [ ] optimize .glb size (most likely textures)
 - [ ] simple analytics (or is AWS enough?)
