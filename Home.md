@@ -27,4 +27,4 @@
 - [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
 - [ ] WebM instead of mp3 (?)
 - [ ] verify that interaction works with mobile (esp. pinch, etc.)
-
+- [ ] can B.js events/actions be used to clean up stuff?
