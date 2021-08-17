@@ -1,15 +1,14 @@
 # TODO:
 - [x] add initial audio loops & cross fading
 - [x] initial movement: rotate horizontally by dragging mouse
-- [ ] play button interaction: hover and click with sound
+- [x] play button interaction: hover and click with sound
 - [ ] move the fish around
 - [ ] transition from intro to main scene
-- [ ] verify that interaction works with mobile (esp. pinch, etc.)
 - [ ] move some of the objects up and down with water (?)
 - [ ] add small amount of shading to the scene (?)
 - [ ] custom loader instead of Babylon.js default
-- [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
-- [ ] WebM instead of mp3 (?)
+- [ ] easing at the end of main part
+- [ ] try out underwater shader
 
 # Infrastructure/technical TODO:
 - [x] TypeScript
@@ -25,3 +24,7 @@
 - [ ] support older browsers via Babel (especially Promises/async/await)
 - [ ] redirect www.unburn.it to unburn.it (?)
 - [ ] remove wiping S3 production at some point (?)
+- [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
+- [ ] WebM instead of mp3 (?)
+- [ ] verify that interaction works with mobile (esp. pinch, etc.)
+
