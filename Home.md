@@ -6,6 +6,8 @@
 - [ ] add the lyrics
 - [ ] move the fish around
 - [ ] move some of the objects up and down with water
+- [ ] move from bottom of the main level back to intro (or beginning)
+- [ ] add the main scene interaction objects
 - [ ] transition from intro to main scene
 - [ ] add small amount of shading to the scene (?)
 - [ ] custom loader instead of Babylon.js default
