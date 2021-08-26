@@ -27,8 +27,8 @@
 - [ ] split JS code at least into loader (small) and main (the large one) bundles
 - [ ] simple analytics (or is AWS enough?)
 - [ ] support older browsers via Babel (especially Promises/async/await)
-- [ ] redirect www.unburn.it to unburn.it (?)
-- [ ] remove wiping S3 production at some point (?)
+- ~[ ] redirect www.unburn.it to unburn.it (?)~
+- ~[ ] remove wiping S3 production at some point (?)~
 - [ ] PEP or similar(?): https://doc.babylonjs.com/start/chap1/first_app
 - [ ] WebM instead of mp3 (?)
 - [ ] verify that interaction works with mobile (esp. pinch, etc.)
