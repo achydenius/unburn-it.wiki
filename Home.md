@@ -4,16 +4,22 @@
 - [x] play button interaction: hover and click with sound
 - [ ] underwater post processing effect
 - [ ] add the lyrics
+- [ ] add some kind of transition to lyrics (blur/fade + the existing distortion?)
 - [ ] move the fish around
 - [ ] move some of the objects up and down with water
 - [ ] move from bottom of the main level back to intro (or beginning)
 - [ ] add custom cursor
 - [ ] add the main scene interaction objects
-- [ ] transition from intro to main scene
-- [ ] add small amount of shading to the scene (?)
+- [ ] transition from intro to main scene (just a fade in?)
+- [ ] add small amount of shading to the scene
 - [ ] custom loader instead of Babylon.js default
 - [ ] easing at the end of main part
-- [ ] easing for the camera up and movement boundaries
+
+# Additional TODO/ideas:
+- [ ] add depth of field effect (blur towards the edges of the sceen) (?)
+- [ ] add some bubbles or similar horizontally moving sprites?
+- [ ] add glow/light effect down from the surface?
+- [ ] easing for the camera up and movement boundaries or remove vertical movement altogether
 
 # Infrastructure/technical TODO:
 - [x] TypeScript
