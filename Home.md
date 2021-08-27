@@ -17,7 +17,8 @@
 - [ ] easing at the end of main part
 
 # Additional TODO/ideas:
-- [ ] add depth of field effect (blur towards the edges of the sceen) (?)
+- [ ] add blur towards the edges of the sceen (depth of field effect)?
+- [ ] add fish eye lens effect?
 - [ ] add some bubbles or similar horizontally moving sprites?
 - [ ] add glow/light effect down from the surface?
 - [ ] easing for the camera up and movement boundaries or remove vertical movement altogether
