@@ -13,6 +13,7 @@
 - [ ] transition from intro to main scene (just a fade in?)
 - [ ] add small amount of shading to the scene
 - [ ] custom loader instead of Babylon.js default
+- [ ] start button or similar for requiring action from user and enabling sounds
 - [ ] easing at the end of main part
 
 # Additional TODO/ideas:
