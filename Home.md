@@ -43,3 +43,4 @@
 - [ ] WebM instead of mp3 (?)
 - [ ] verify that interaction works with mobile (esp. pinch, etc.)
 - [ ] can B.js events/actions be used to clean up stuff?
+- [ ] full screen on mobile
