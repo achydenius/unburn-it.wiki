@@ -15,6 +15,7 @@
 - [ ] custom loader instead of Babylon.js default
 - [ ] start button or similar for requiring action from user and enabling sounds
 - [ ] easing at the end of main part
+- [ ] some ambient sounds after song has played through
 
 # Additional TODO/ideas:
 - [ ] add blur towards the edges of the sceen (depth of field effect)?
@@ -22,6 +23,7 @@
 - [ ] add some bubbles or similar horizontally moving sprites?
 - [ ] add glow/light effect down from the surface?
 - [ ] easing for the camera up and movement boundaries or remove vertical movement altogether
+- [ ] animate the displacement a bit?
 
 # Infrastructure/technical TODO:
 - [x] TypeScript
