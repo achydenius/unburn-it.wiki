@@ -2,15 +2,15 @@
 - [x] add initial audio loops & cross fading
 - [x] initial movement: rotate horizontally by dragging mouse
 - [x] play button interaction: hover and click with sound
-- [ ] underwater post processing effect
-- [ ] add the lyrics
-- [ ] add some kind of transition to lyrics (blur/fade + the existing distortion?)
+- [x] underwater post processing effect
+- [x] add the lyrics
+- [x] add some kind of transition to lyrics (blur/fade + the existing distortion?)
 - [ ] move the fish around
 - [ ] move some of the objects up and down with water
 - [ ] move from bottom of the main level back to intro (or beginning)
 - [ ] add custom cursor
 - [ ] add the main scene interaction objects
-- [ ] transition from intro to main scene (just a fade in?)
+- [ ] transition from intro to main scene: a more controlled spin/rotation
 - [ ] add small amount of shading to the scene
 - [ ] custom loader instead of Babylon.js default
 - [ ] start button or similar for requiring action from user and enabling sounds
@@ -23,7 +23,7 @@
 - [ ] add some bubbles or similar horizontally moving sprites?
 - [ ] add glow/light effect down from the surface?
 - [ ] easing for the camera up and movement boundaries or remove vertical movement altogether
-- [ ] animate the displacement a bit?
+- [ ] animate the displacement a bit? A custom perlin noise -shader?
 
 # Infrastructure/technical TODO:
 - [x] TypeScript
