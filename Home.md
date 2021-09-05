@@ -15,7 +15,7 @@
 - [ ] custom loader instead of Babylon.js default
 - [ ] start button or similar for requiring action from user and enabling sounds
 - [ ] easing at the end of main part
-- [ ] some ambient sounds after song has played through
+- [x] some ambient sounds after song has played through
 
 # Additional TODO/ideas:
 - [ ] add blur towards the edges of the sceen (depth of field effect)?
@@ -30,7 +30,7 @@
 - [x] CDK for setting up infrastructure
 - [x] deployment pipeline (CDK)
 - [x] separate dev & prod deployments (dev.unburn.it & unburn.it)
-- [ ] optimize .glb size (mostly textures)
+- [x] optimize .glb size (mostly textures)
 - [ ] favicon
 - [ ] social sharing metadata etc. (also for placeholder page)
 - [x] replace Howler with Babylon.js audio
