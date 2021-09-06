@@ -17,6 +17,11 @@
 - [ ] easing at the end of main part
 - [x] some ambient sounds after song has played through
 
+# Bugs
+- [ ] mouse over triggers the sound before everything is loaded
+- [ ] ambient sound order: V1 <--> V4 <--> V2 <--> V3
+- [ ] fix lyrics positions to the scene (instead of triggering them when time's up)
+
 # Additional TODO/ideas:
 - [ ] add blur towards the edges of the sceen (depth of field effect)?
 - [ ] add fish eye lens effect?
